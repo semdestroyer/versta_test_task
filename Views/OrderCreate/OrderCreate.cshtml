@@ -1,0 +1,56 @@
+@{
+    if (IsPost) {
+        string SenderCity = Request.Form["SenderCity"];
+        string SenderAddress = Request.Form["SenderAddress"];
+        int employeecount = Request.Form["employees"].AsInt();
+
+        <text>
+          Создание заказа: <br />
+          Адрес отправителя: @companyname <br />
+          Город получателя: @contactname <br />
+          Адрес получателя: @employeecount <br />
+          Вес груза: @contactname <br />
+          Дата забора груза: @employeecount <br />
+        </text>
+    }
+}
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Создание Заказа</title>
+    </head>
+    <body>
+      <form method="post" >
+        <fieldset>
+          <legend>Создание Заказа</legend>
+          <div>
+            <label for="SenderCity">Город отправителя:</label>
+            <input type="text" name="SenderCity" value="" />
+          </div>
+          <div>
+            <label for="SenderAddress">Адрес отправителя:</label>
+            <input type="text" name="SenderAddress" value="" />
+          </div>
+          <div>
+            <label for="RecipientCity">Город получателя:</label>
+            <input type="text" name="RecipientCity" value="" />
+          </div>
+          <div>
+            <label for="RecipientAddress">Адрес получателя:</label>
+            <input type="text" name="RecipientAddress" value="" />
+          </div>
+          <div>
+            <label for="CargoMass">Вес груза:</label>
+            <input type="text" name="CargoMass" value="" />
+          </div>
+          <div>
+            <label for="DateOfReceiving">Дата забора груза:</label>
+            <input type="text" name="DateOfReceiving" value="" />
+          </div>
+          <div>
+            <label>&nbsp;</label>
+            <input type="submit" value="Submit" class="submit" />
+          </div>
+        </fieldset>
+      </form>
+    </body>
