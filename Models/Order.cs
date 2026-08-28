@@ -4,23 +4,22 @@ namespace versta_test.Models;
 
 public class Order
 {
-    [Required]
     public int Id { get; set;}
 
     [Required]
-    public string SenderCity;
+    public string SenderCity { get; set;}
     
     [Required]
-    public string SenderAddress;
+    public string SenderAddress{ get; set;}
 
    [Required]
-    public string RecipientCity;
+    public string RecipientCity { get; set;}
     
    [Required]
-    public string RecipientAddress;
+    public string RecipientAddress { get; set;}
 
    [Required]
-    public float CargoMass;
+    public float CargoMass { get; set;}
 
     [Required]
     public DateTime DateOfReceiving { get; set;} = DateTime.Now;

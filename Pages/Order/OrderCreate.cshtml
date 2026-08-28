@@ -1,19 +1,6 @@
-@{
-    if (IsPost) {
-        string SenderCity = Request.Form["SenderCity"];
-        string SenderAddress = Request.Form["SenderAddress"];
-        int employeecount = Request.Form["employees"].AsInt();
+@page
+@model versta_test.Models.Order
 
-        <text>
-          Создание заказа: <br />
-          Адрес отправителя: @companyname <br />
-          Город получателя: @contactname <br />
-          Адрес получателя: @employeecount <br />
-          Вес груза: @contactname <br />
-          Дата забора груза: @employeecount <br />
-        </text>
-    }
-}
 <!DOCTYPE html>
 <html>
     <head>
