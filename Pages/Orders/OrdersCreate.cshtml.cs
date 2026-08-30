@@ -23,15 +23,11 @@ public class OrdersCreateModel : PageModel
       
     }
 
-    // Обработчик POST-запроса
+
     public async Task<IActionResult> OnPostAsync()
     {
     
-        // if (!ModelState.IsValid)
-        // {
-       
-        //     return Page(); 
-        // }
+
     Console.WriteLine($"Input is null: {Input == null}");
     
     if (Input != null)
