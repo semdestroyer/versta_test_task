@@ -6,7 +6,8 @@ namespace versta_test.Controllers;
 
 public class OrderController : Controller
 {
-    public IActionResult Order()
+    [HttpGet("{id}")]
+    public IActionResult Order(int id)
     {
         return View();
     }

@@ -1,0 +1,41 @@
+@page
+@model versta_test.Pages.Orders.OrdersSingleModel
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Просмотр Заказа</title>
+</head>
+<body>
+    <h2>Просмотр Заказа</h2>
+    
+    <div asp-validation-summary="All" class="text-danger"></div>
+    
+            <legend>Заказ: @Model.OrderSingle.Id</legend>
+            
+            <div>
+                <label>Город отправителя: @Model.OrderSingle.SenderCity</label>
+            </div>
+            
+            <div>
+                   <label>Адрес отправителя: @Model.OrderSingle.SenderAddress</label>
+            </div>
+            
+            <div>
+                   <label>Город получателя: @Model.OrderSingle.RecipientCity</label>
+            </div>
+            
+            <div>
+                   <label>Адрес получателя: @Model.OrderSingle.RecipientAddress</label>
+            </div>
+            
+            <div>
+                   <label>Вес груза: @Model.OrderSingle.CargoMass</label>
+            </div>
+            
+            <div>
+                   <label>Дата забора груза: @Model.OrderSingle.DateOfReceiving</label>
+            </div>
+            
+</body>
+</html>

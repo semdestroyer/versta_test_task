@@ -19,6 +19,10 @@ namespace versta_test.Validators
             .Length(1,20)
             .NotNull();
             RuleFor(x => x.DateOfReceiving)
+            .GreaterThanOrEqualTo(DateTime.Now.Date)
+            .WithMessage("Дата не может быть в прошлом")
+            // .LessThanOrEqualTo(DateTime.Now.AddYears(1))
+            // .WithMessage("Дата слишком далеко в будущем")
             .Must(checkValidDate)
             .NotNull(); 
             RuleFor(x => x.CargoMass)

@@ -21,7 +21,6 @@
 - В данной версии Razor Pages MVC 
 - Entity Framework
 - Сейчас sqlite для наглядности
-- fluentvalidation для валидации форм
 
 ## 
 

@@ -1,0 +1,66 @@
+@page
+@model versta_test.Pages.Orders.OrdersCreateModel
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Создание Заказа</title>
+</head>
+<body>
+    <h2>Создание Заказа</h2>
+    
+    <div asp-validation-summary="All" class="text-danger"></div>
+    
+    <form method="post">
+      @Html.AntiForgeryToken() 
+        <fieldset>
+            <legend>Создание Заказа</legend>
+            
+            <div>
+                <label asp-for="Input.SenderCity">Город отправителя:</label>
+                <input asp-for="Input.SenderCity" />
+                <span asp-validation-for="Input.SenderCity" class="text-danger"></span>
+            </div>
+            
+            <div>
+                <label asp-for="Input.SenderAddress">Адрес отправителя:</label>
+                <input asp-for="Input.SenderAddress" />
+                <span asp-validation-for="Input.SenderAddress" class="text-danger"></span>
+            </div>
+            
+            <div>
+                <label asp-for="Input.RecipientCity">Город получателя:</label>
+                <input asp-for="Input.RecipientCity" />
+                <span asp-validation-for="Input.RecipientCity" class="text-danger"></span>
+            </div>
+            
+            <div>
+                <label asp-for="Input.RecipientAddress">Адрес получателя:</label>
+                <input asp-for="Input.RecipientAddress" />
+                <span asp-validation-for="Input.RecipientAddress" class="text-danger"></span>
+            </div>
+            
+            <div>
+                <label asp-for="Input.CargoMass">Вес груза:</label>
+                <input asp-for="Input.CargoMass" type="number" step="0.1" />
+                <span asp-validation-for="Input.CargoMass" class="text-danger"></span>
+            </div>
+            
+            <div>
+                <label asp-for="Input.DateOfReceiving">Дата забора груза:</label>
+                <input asp-for="Input.DateOfReceiving" type="date" />
+                <span asp-validation-for="Input.DateOfReceiving" class="text-danger"></span>
+            </div>
+            
+            <div>
+                <button type="submit">Отправить</button>
+            </div>
+        </fieldset>
+    </form>
+
+    @if (!string.IsNullOrEmpty(Model.SuccessMessage))
+    {
+        <div class="alert alert-success">@Model.SuccessMessage</div>
+    }
+</body>
+</html>
